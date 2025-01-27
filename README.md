@@ -1,7 +1,7 @@
-# JRFinder
-Predicting jelly roll motifs from sequences
-## Using JRFinder
-You can run JRFinder using the following command:
+# JRSeek
+Predicting jelly roll folds from sequences
+## Using JRSeek
+You can run JRSeek using the following command:
 ```bash
 python make_predictions.py embeddings.npy
 ```
